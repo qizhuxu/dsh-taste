@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "pluginVersion": "0.3.5",
-  "generatedAt": "2026-11-10T11:14:07.791Z",
+  "pluginVersion": "0.3.6",
+  "generatedAt": "2026-12-26T10:00:13.165Z",
   "sources": [
     {
       "id": "taste-skill",
       "repo": "Leonxlnx/taste-skill",
       "ref": "main",
-      "commit": "f6b76575f949707b4e3c37cd86cb44b0b98643e8",
+      "commit": "033b4aa63209158a6a8dd90c8a20bc2e782efbca",
       "homepage": "https://github.com/Leonxlnx/taste-skill",
       "license": "MIT"
     }
@@ -90,19 +90,34 @@
       "treeHash": "90f8b1cebb0b97be87ea32d7b931e8d4e008e9d119afff04464e176112765683"
     },
     {
-      "dir": "taste-skill",
-      "name": "design-taste-frontend",
-      "primary": true,
-      "description": "tasteskill 2.5.1, the anti-slop frontend skill. Builds professional company websites at the level of figma.com and x.ai: plain copy in a voice of its own, one system, one section per screen, equal edges, real photographs and real product UI (licensed stand-in photographs when the client has none; a product render only when the brief asks for 3D), a hero entrance and one or two dealt moments on every page, shader effects and scenes only on tech, gaming and software pages, quiet micro-interactions, and a checker and finish gate that enforce it in a real browser. Use this whenever you build, design, redesign, restyle, polish or review a landing page, company, product, shop, cafe, hotel, studio, SaaS, AI, developer-tool or game site, as static HTML/CSS or inside an existing React, Next.js, Vue, Svelte, Astro or Tailwind project, or when the user says a page looks generic, templated or \"AI-made\".",
+      "dir": "taste-copywriting",
+      "name": "taste-copywriting",
+      "primary": false,
+      "description": "Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product descriptions, navigation, buttons, forms, errors and dashboards. Keep facts precise and match the reader's language. Works independently of the design skill.",
       "whenToUse": null,
       "modelInvocable": true,
       "userInvocable": true,
       "source": "taste-skill",
       "origin": "upstream",
-      "bodyStart": 2117,
-      "files": 1631,
-      "bytes": 36601022,
-      "treeHash": "7c3e6f1867f67428895d9394376a5885b8ee5b405b8fd586dfffc1f54bdd8633"
+      "bodyStart": 318,
+      "files": 1,
+      "bytes": 2332,
+      "treeHash": "b9772a76e29be7b6bf4808dbcdc7c87062609796ce14ccb2cc72c67c0ae1dc92"
+    },
+    {
+      "dir": "taste-skill",
+      "name": "design-taste-frontend",
+      "primary": true,
+      "description": "Design, build or critique distinctive websites, landing pages, product pages, portfolios and working web dashboards. Use for new frontend work, redesigns or generic AI-looking UI. Includes brief-specific art direction, plain language and a local responsive browser check.",
+      "whenToUse": null,
+      "modelInvocable": true,
+      "userInvocable": true,
+      "source": "taste-skill",
+      "origin": "upstream",
+      "bodyStart": 1207,
+      "files": 3531,
+      "bytes": 117243499,
+      "treeHash": "82248be316f67c5663d0082fc4e89947cc229b55b52e7f87789d7f5de27001a8"
     },
     {
       "dir": "taste-skill-v1",
