@@ -5,21 +5,28 @@
       "id": "taste-skill",
       "repo": "Leonxlnx/taste-skill",
       "ref": "main",
-      "commit": "f6b76575f949707b4e3c37cd86cb44b0b98643e8",
+      "commit": "033b4aa63209158a6a8dd90c8a20bc2e782efbca",
       "homepage": "https://github.com/Leonxlnx/taste-skill",
       "license": "MIT"
     }
   ],
   "upstreamDirs": [
+    "taste-copywriting",
     "taste-skill"
   ],
   "skipped": [],
   "skills": [
     {
+      "dir": "taste-copywriting",
+      "name": "taste-copywriting",
+      "files": 1,
+      "treeHash": "b9772a76e29be7b6bf4808dbcdc7c87062609796ce14ccb2cc72c67c0ae1dc92"
+    },
+    {
       "dir": "taste-skill",
       "name": "design-taste-frontend",
-      "files": 1631,
-      "treeHash": "7c3e6f1867f67428895d9394376a5885b8ee5b405b8fd586dfffc1f54bdd8633"
+      "files": 3531,
+      "treeHash": "82248be316f67c5663d0082fc4e89947cc229b55b52e7f87789d7f5de27001a8"
     }
   ]
 }
